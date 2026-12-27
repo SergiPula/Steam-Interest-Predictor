@@ -1,0 +1,312 @@
+[
+  {
+    "user_id": "doctr",
+    "item_id": "250320",
+    "app_name": "The Wolf Among Us",
+    "price": 24.99,
+    "is_free": 0,
+    "actual_interested": 1,
+    "prediction_label": "interested",
+    "probability_interested": 0.9033,
+    "raised_interest": [
+      {
+        "sentence": "The game has the atmospheric tag, which raised the chance of interest.",
+        "contribution": 0.236
+      },
+      {
+        "sentence": "The median price of the user's other games is $12.99, which raised the chance of interest.",
+        "contribution": 0.0938
+      },
+      {
+        "sentence": "The game has the singleplayer tag, which raised the chance of interest.",
+        "contribution": 0.0826
+      }
+    ],
+    "lowered_interest": [
+      {
+        "sentence": "Adventure is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.4607
+      },
+      {
+        "sentence": "The game is paid, which lowered the chance of interest.",
+        "contribution": -0.1949
+      },
+      {
+        "sentence": "6% of the user's priced history games are free-to-play, which lowered the chance of interest.",
+        "contribution": -0.19
+      },
+      {
+        "sentence": "Indie is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.1286
+      },
+      {
+        "sentence": "The game was released in 2013, which lowered the chance of interest.",
+        "contribution": -0.1284
+      }
+    ],
+    "counterfactuals": {
+      "needed": false,
+      "current_price": 24.99,
+      "current_is_free": 0,
+      "suggestions": [],
+      "note": "No counterfactual is needed because the prediction is interested."
+    }
+  },
+  {
+    "user_id": "xfluttersx",
+    "item_id": "202530",
+    "app_name": "Sonic the Hedgehog 4 - Episode I",
+    "price": 9.99,
+    "is_free": 0,
+    "actual_interested": 0,
+    "prediction_label": "not interested",
+    "probability_interested": 0.8989,
+    "raised_interest": [
+      {
+        "sentence": "The game has the singleplayer tag, which raised the chance of interest.",
+        "contribution": 0.0826
+      }
+    ],
+    "lowered_interest": [
+      {
+        "sentence": "Adventure is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.4607
+      },
+      {
+        "sentence": "The game is paid, which lowered the chance of interest.",
+        "contribution": -0.1949
+      },
+      {
+        "sentence": "Indie is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.1286
+      },
+      {
+        "sentence": "15% of the user's priced history games are free-to-play, which lowered the chance of interest.",
+        "contribution": -0.0986
+      },
+      {
+        "sentence": "Action is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.0593
+      }
+    ],
+    "counterfactuals": {
+      "needed": true,
+      "current_price": 9.99,
+      "current_is_free": 0,
+      "suggestions": [
+        {
+          "change": "lower_price",
+          "new_price": 0.65,
+          "new_is_free": 0,
+          "new_probability_interested": 0.9,
+          "new_prediction": "interested",
+          "sentence": "Lower the price from $9.99 to $0.65. That is the smallest price drop that changes the prediction. The probability of interest would rise to 90.0%."
+        },
+        {
+          "change": "make_free_to_play",
+          "new_price": 0.0,
+          "new_is_free": 1,
+          "new_probability_interested": 0.9474,
+          "new_prediction": "interested",
+          "sentence": "Make the game free-to-play. The probability of interest would rise to 94.7%."
+        }
+      ],
+      "note": "These suggestions change only price or free-to-play. Genre, tags, and release year stay fixed."
+    }
+  },
+  {
+    "user_id": "js41637",
+    "item_id": "227300",
+    "app_name": "Euro Truck Simulator 2",
+    "price": 19.99,
+    "is_free": 0,
+    "actual_interested": 1,
+    "prediction_label": "not interested",
+    "probability_interested": 0.8771,
+    "raised_interest": [
+      {
+        "sentence": "The game has the simulation genre, which raised the chance of interest.",
+        "contribution": 0.3764
+      },
+      {
+        "sentence": "The game has the indie genre, which raised the chance of interest.",
+        "contribution": 0.2802
+      },
+      {
+        "sentence": "The game has the atmospheric tag, which raised the chance of interest.",
+        "contribution": 0.236
+      },
+      {
+        "sentence": "The game has the singleplayer tag, which raised the chance of interest.",
+        "contribution": 0.0826
+      }
+    ],
+    "lowered_interest": [
+      {
+        "sentence": "Adventure is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.4607
+      },
+      {
+        "sentence": "The game has the simulation tag, which lowered the chance of interest.",
+        "contribution": -0.3447
+      },
+      {
+        "sentence": "2% of the user's priced history games are free-to-play, which lowered the chance of interest.",
+        "contribution": -0.2312
+      },
+      {
+        "sentence": "The game has the open world tag, which lowered the chance of interest.",
+        "contribution": -0.2173
+      },
+      {
+        "sentence": "The game is paid, which lowered the chance of interest.",
+        "contribution": -0.1949
+      }
+    ],
+    "counterfactuals": {
+      "needed": true,
+      "current_price": 19.99,
+      "current_is_free": 0,
+      "suggestions": [
+        {
+          "change": "make_free_to_play",
+          "new_price": 0.0,
+          "new_is_free": 1,
+          "new_probability_interested": 0.936,
+          "new_prediction": "interested",
+          "sentence": "Make the game free-to-play. The probability of interest would rise to 93.6%."
+        }
+      ],
+      "note": "These suggestions change only price or free-to-play. Genre, tags, and release year stay fixed."
+    }
+  },
+  {
+    "user_id": "DJKamBer",
+    "item_id": "304930",
+    "app_name": "Unturned",
+    "price": 0.0,
+    "is_free": 1,
+    "actual_interested": 1,
+    "prediction_label": "not interested",
+    "probability_interested": 0.8549,
+    "raised_interest": [
+      {
+        "sentence": "The game is free-to-play, which raised the chance of interest.",
+        "contribution": 0.4984
+      },
+      {
+        "sentence": "The game has the indie genre, which raised the chance of interest.",
+        "contribution": 0.2802
+      },
+      {
+        "sentence": "The game has the atmospheric tag, which raised the chance of interest.",
+        "contribution": 0.236
+      },
+      {
+        "sentence": "The game has the casual genre, which raised the chance of interest.",
+        "contribution": 0.2222
+      },
+      {
+        "sentence": "The game has the singleplayer tag, which raised the chance of interest.",
+        "contribution": 0.0826
+      }
+    ],
+    "lowered_interest": [
+      {
+        "sentence": "The game was released in 2017, which lowered the chance of interest.",
+        "contribution": -0.6718
+      },
+      {
+        "sentence": "The game has the free to play genre, which lowered the chance of interest.",
+        "contribution": -0.6444
+      },
+      {
+        "sentence": "Adventure is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.4607
+      },
+      {
+        "sentence": "The game has the open world tag, which lowered the chance of interest.",
+        "contribution": -0.2173
+      },
+      {
+        "sentence": "Indie is one of this user's favorite genres, which lowered the chance of interest.",
+        "contribution": -0.1286
+      }
+    ],
+    "counterfactuals": {
+      "needed": true,
+      "current_price": 0.0,
+      "current_is_free": 1,
+      "suggestions": [],
+      "note": "This game is already free-to-play. The allowed changes are price and free-to-play, so there is no further store change to try."
+    }
+  },
+  {
+    "user_id": "starkillershadow553",
+    "item_id": "238090",
+    "app_name": "Sniper Elite 3",
+    "price": 29.99,
+    "is_free": 0,
+    "actual_interested": 1,
+    "prediction_label": "not interested",
+    "probability_interested": 0.8092,
+    "raised_interest": [
+      {
+        "sentence": "The game has the atmospheric tag, which raised the chance of interest.",
+        "contribution": 0.236
+      },
+      {
+        "sentence": "The game has the online co op tag, which raised the chance of interest.",
+        "contribution": 0.2008
+      },
+      {
+        "sentence": "The game has the strategy tag, which raised the chance of interest.",
+        "contribution": 0.1097
+      },
+      {
+        "sentence": "The game has the singleplayer tag, which raised the chance of interest.",
+        "contribution": 0.0826
+      },
+      {
+        "sentence": "The game has the co op tag, which raised the chance of interest.",
+        "contribution": 0.0792
+      }
+    ],
+    "lowered_interest": [
+      {
+        "sentence": "This user has no remaining library history, which lowered the chance of interest.",
+        "contribution": -1.6717
+      },
+      {
+        "sentence": "The game has the simulation tag, which lowered the chance of interest.",
+        "contribution": -0.3447
+      },
+      {
+        "sentence": "The game was released in 2014, which lowered the chance of interest.",
+        "contribution": -0.2642
+      },
+      {
+        "sentence": "The game has the open world tag, which lowered the chance of interest.",
+        "contribution": -0.2173
+      },
+      {
+        "sentence": "The game is paid, which lowered the chance of interest.",
+        "contribution": -0.1949
+      }
+    ],
+    "counterfactuals": {
+      "needed": true,
+      "current_price": 29.99,
+      "current_is_free": 0,
+      "suggestions": [],
+      "note": "No allowed change flips this prediction to interested. Making the game free-to-play would raise the probability only to 89.8%, still below the 90% cutoff.",
+      "best_failed_change": {
+        "change": "make_free_to_play",
+        "new_price": 0.0,
+        "new_is_free": 1,
+        "new_probability_interested": 0.898,
+        "new_prediction": "not interested"
+      }
+    }
+  }
+]

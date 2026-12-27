@@ -1,0 +1,236 @@
+{
+  "model": "l2_logistic_regression",
+  "seed": 42,
+  "n_features": 53,
+  "dropped_features": {
+    "library_size": "almost identical to history_size",
+    "game_genre_early_access": "almost identical to early_access"
+  },
+  "threshold_selection": {
+    "method": "maximize balanced accuracy on 5-fold training out-of-fold probabilities",
+    "threshold": 0.9,
+    "balanced_accuracy": 0.6279,
+    "recall_negative": 0.6623,
+    "precision_negative": 0.1622
+  },
+  "train_oof": {
+    "roc_auc": 0.6723,
+    "at_chosen_threshold": {
+      "threshold": 0.9,
+      "n": 41999,
+      "positive_rate": 0.8938,
+      "accuracy": 0.6008,
+      "balanced_accuracy": 0.6279,
+      "precision_positive": 0.9366,
+      "recall_positive": 0.5935,
+      "f1_positive": 0.7266,
+      "precision_negative": 0.1622,
+      "recall_negative": 0.6623,
+      "f1_negative": 0.2606,
+      "roc_auc": 0.6723,
+      "pr_auc_positive": 0.9361,
+      "pr_auc_negative": 0.2117,
+      "brier_score": 0.0908,
+      "mean_predicted_probability": 0.8937,
+      "predicted_negative": 18215,
+      "confusion_matrix": {
+        "tn": 2955,
+        "fp": 1507,
+        "fn": 15260,
+        "tp": 22277
+      }
+    }
+  },
+  "train_fit": {
+    "threshold": 0.9,
+    "n": 41999,
+    "positive_rate": 0.8938,
+    "accuracy": 0.601,
+    "balanced_accuracy": 0.6296,
+    "precision_positive": 0.9373,
+    "recall_positive": 0.5933,
+    "f1_positive": 0.7267,
+    "precision_negative": 0.1629,
+    "recall_negative": 0.6658,
+    "f1_negative": 0.2618,
+    "roc_auc": 0.6783,
+    "pr_auc_positive": 0.9379,
+    "pr_auc_negative": 0.2186,
+    "brier_score": 0.0904,
+    "mean_predicted_probability": 0.8937,
+    "predicted_negative": 18236,
+    "confusion_matrix": {
+      "tn": 2971,
+      "fp": 1491,
+      "fn": 15265,
+      "tp": 22272
+    }
+  },
+  "test": {
+    "majority_baseline": {
+      "threshold": 0.5,
+      "n": 10500,
+      "positive_rate": 0.8938,
+      "accuracy": 0.8938,
+      "balanced_accuracy": 0.5,
+      "precision_positive": 0.8938,
+      "recall_positive": 1.0,
+      "f1_positive": 0.9439,
+      "precision_negative": 0.0,
+      "recall_negative": 0.0,
+      "f1_negative": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc_positive": 0.8938,
+      "pr_auc_negative": 0.1062,
+      "brier_score": 0.0949,
+      "mean_predicted_probability": 0.8938,
+      "predicted_negative": 0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 1115,
+        "fn": 0,
+        "tp": 9385
+      }
+    },
+    "logistic_threshold_0_5": {
+      "threshold": 0.5,
+      "n": 10500,
+      "positive_rate": 0.8938,
+      "accuracy": 0.8934,
+      "balanced_accuracy": 0.4998,
+      "precision_positive": 0.8938,
+      "recall_positive": 0.9996,
+      "f1_positive": 0.9437,
+      "precision_negative": 0.0,
+      "recall_negative": 0.0,
+      "f1_negative": 0.0,
+      "roc_auc": 0.6722,
+      "pr_auc_positive": 0.9375,
+      "pr_auc_negative": 0.215,
+      "brier_score": 0.0906,
+      "mean_predicted_probability": 0.8945,
+      "predicted_negative": 4,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 1115,
+        "fn": 4,
+        "tp": 9381
+      }
+    },
+    "logistic_chosen_threshold": {
+      "threshold": 0.9,
+      "n": 10500,
+      "positive_rate": 0.8938,
+      "accuracy": 0.6083,
+      "balanced_accuracy": 0.6232,
+      "precision_positive": 0.9343,
+      "recall_positive": 0.6043,
+      "f1_positive": 0.7339,
+      "precision_negative": 0.1616,
+      "recall_negative": 0.6422,
+      "f1_negative": 0.2583,
+      "roc_auc": 0.6722,
+      "pr_auc_positive": 0.9375,
+      "pr_auc_negative": 0.215,
+      "brier_score": 0.0906,
+      "mean_predicted_probability": 0.8945,
+      "predicted_negative": 4430,
+      "confusion_matrix": {
+        "tn": 716,
+        "fp": 399,
+        "fn": 3714,
+        "tp": 5671
+      }
+    }
+  },
+  "tree_comparison": [
+    {
+      "model": "decision_tree_depth_3_balanced",
+      "train_oof_roc_auc": 0.649,
+      "test": {
+        "threshold": 0.5,
+        "n": 10500,
+        "positive_rate": 0.8938,
+        "accuracy": 0.4458,
+        "balanced_accuracy": 0.6038,
+        "precision_positive": 0.9455,
+        "recall_positive": 0.4032,
+        "f1_positive": 0.5653,
+        "precision_negative": 0.138,
+        "recall_negative": 0.8045,
+        "f1_negative": 0.2356,
+        "roc_auc": 0.6533,
+        "pr_auc_positive": 0.9295,
+        "pr_auc_negative": 0.18,
+        "brier_score": 0.2277,
+        "mean_predicted_probability": 0.5332,
+        "predicted_negative": 6498,
+        "confusion_matrix": {
+          "tn": 897,
+          "fp": 218,
+          "fn": 5601,
+          "tp": 3784
+        }
+      }
+    },
+    {
+      "model": "decision_tree_depth_4_balanced",
+      "train_oof_roc_auc": 0.6682,
+      "test": {
+        "threshold": 0.5,
+        "n": 10500,
+        "positive_rate": 0.8938,
+        "accuracy": 0.6727,
+        "balanced_accuracy": 0.6142,
+        "precision_positive": 0.9264,
+        "recall_positive": 0.6884,
+        "f1_positive": 0.7899,
+        "precision_negative": 0.1707,
+        "recall_negative": 0.5399,
+        "f1_negative": 0.2594,
+        "roc_auc": 0.6661,
+        "pr_auc_positive": 0.9342,
+        "pr_auc_negative": 0.196,
+        "brier_score": 0.2236,
+        "mean_predicted_probability": 0.5423,
+        "predicted_negative": 3526,
+        "confusion_matrix": {
+          "tn": 602,
+          "fp": 513,
+          "fn": 2924,
+          "tp": 6461
+        }
+      }
+    },
+    {
+      "model": "decision_tree_depth_5_balanced",
+      "train_oof_roc_auc": 0.6791,
+      "test": {
+        "threshold": 0.5,
+        "n": 10500,
+        "positive_rate": 0.8938,
+        "accuracy": 0.7456,
+        "balanced_accuracy": 0.6325,
+        "precision_positive": 0.9274,
+        "recall_positive": 0.7761,
+        "f1_positive": 0.8451,
+        "precision_negative": 0.206,
+        "recall_negative": 0.4888,
+        "f1_negative": 0.2898,
+        "roc_auc": 0.6823,
+        "pr_auc_positive": 0.939,
+        "pr_auc_negative": 0.2174,
+        "brier_score": 0.2183,
+        "mean_predicted_probability": 0.5514,
+        "predicted_negative": 2646,
+        "confusion_matrix": {
+          "tn": 545,
+          "fp": 570,
+          "fn": 2101,
+          "tp": 7284
+        }
+      }
+    }
+  ],
+  "kept_model_reason": "Logistic regression was kept for its simpler explanations, accepting a slightly lower ROC-AUC on both the training folds (0.672 vs 0.679) and the test set (0.672 vs 0.682)."
+}

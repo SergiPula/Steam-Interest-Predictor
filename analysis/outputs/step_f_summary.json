@@ -1,0 +1,14 @@
+{
+  "n_test": 10500,
+  "predicted_not_interested": 4430,
+  "already_free_cannot_change": 1301,
+  "flipped_by_price_discount": 88,
+  "flipped_only_by_free_to_play": 2385,
+  "not_flipped_by_allowed_changes": 1957,
+  "n_examples": 5,
+  "threshold": 0.9,
+  "mutable_fields": [
+    "price",
+    "is_free"
+  ]
+}

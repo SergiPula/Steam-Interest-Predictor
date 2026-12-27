@@ -1,0 +1,28 @@
+{
+  "n_pairs": 52499,
+  "n_train": 41999,
+  "n_test": 10500,
+  "train_positive_rate": 0.8938,
+  "test_positive_rate": 0.8938,
+  "n_features": 55,
+  "history_missing_share": 0.1056,
+  "top_tags_from_train": [
+    "Action",
+    "Multiplayer",
+    "Co-op",
+    "Singleplayer",
+    "Adventure",
+    "Shooter",
+    "FPS",
+    "First-Person",
+    "Online Co-Op",
+    "Indie",
+    "Open World",
+    "Strategy",
+    "Atmospheric",
+    "Funny",
+    "Simulation"
+  ],
+  "release_year_median_from_train": 2013.0,
+  "users_in_both_splits": 5399
+}

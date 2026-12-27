@@ -1,0 +1,105 @@
+{
+  "games": {
+    "n_games": 32132,
+    "missing_name": 1,
+    "missing_genres": 3282,
+    "missing_tags": 162,
+    "missing_or_unparsed_price": 1387,
+    "free_games": 1900,
+    "numeric_paid_games": 28845,
+    "missing_release_year": 2168,
+    "early_access_games": 1947,
+    "price_min": 0.0,
+    "price_median": 4.99,
+    "price_max": 995.0,
+    "top_genres": [
+      [
+        "Indie",
+        15858
+      ],
+      [
+        "Action",
+        11319
+      ],
+      [
+        "Casual",
+        8282
+      ],
+      [
+        "Adventure",
+        8242
+      ],
+      [
+        "Strategy",
+        6957
+      ],
+      [
+        "Simulation",
+        6699
+      ],
+      [
+        "RPG",
+        5479
+      ],
+      [
+        "Free to Play",
+        2031
+      ],
+      [
+        "Early Access",
+        1462
+      ],
+      [
+        "Sports",
+        1257
+      ]
+    ]
+  },
+  "reviews": {
+    "n_review_users_with_reviews": 25458,
+    "empty_review_users": 28,
+    "n_reviews_raw": 59305,
+    "duplicate_user_item_pairs": 874,
+    "recommend_true": 51692,
+    "recommend_false": 6739,
+    "reviews_per_user_median": 1.0,
+    "reviews_per_user_mean": 2.2951920810747115
+  },
+  "libraries": {
+    "n_library_users": 87626,
+    "n_owned_rows": 5153209,
+    "library_size_median": 26.0,
+    "zero_playtime_share": 0.36248539502279065
+  },
+  "joins": {
+    "reviews_without_game_metadata": 5234,
+    "review_users_missing_library": 4,
+    "labeled_rows_after_metadata_join": 53197,
+    "labeled_rows_missing_price": 698,
+    "modeling_rows_with_price": 52499,
+    "modeling_positive": 46922,
+    "modeling_negative": 5577,
+    "modeling_positive_rate": 0.8938,
+    "modeling_rows_target_in_library": 39785
+  },
+  "modeling_price": {
+    "min": 0.0,
+    "median": 9.99,
+    "max": 771.71,
+    "free_share": 0.27956722985199717
+  },
+  "task": {
+    "unit": "one user review of one game",
+    "positive": "recommend is true",
+    "negative": "recommend is false",
+    "keep_rule": "keep reviews that join to game metadata and have a parsed price, including free-to-play as price 0"
+  },
+  "sample": {
+    "n_rows": 40,
+    "n_positive": 20,
+    "n_negative": 20,
+    "mean_genre_overlap_positive": 1.3,
+    "mean_genre_overlap_negative": 1.35,
+    "share_target_in_library": 0.675
+  }
+}

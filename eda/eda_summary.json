@@ -1,0 +1,321 @@
+{
+  "n_pairs": 52499,
+  "n_users": 24259,
+  "n_games": 3094,
+  "positive": 46922,
+  "negative": 5577,
+  "positive_rate": 0.8937694051315264,
+  "reviews_per_user_median": 1.0,
+  "reviews_per_user_mean": 2.1641040438600108,
+  "price_min": 0.0,
+  "price_median": 9.99,
+  "price_max": 771.71,
+  "free_share": 0.27956722985199717,
+  "history_size_median": 80.0,
+  "history_size_mean": 125.39747423760453,
+  "history_missing_share": 0.10560201146688508,
+  "playtime_median": 48.0,
+  "release_year_min": 1989.0,
+  "release_year_max": 2017.0,
+  "genre_overlap_mean_pos": 1.2739013682281233,
+  "genre_overlap_mean_neg": 1.287430518199749,
+  "corr_with_interested": {
+    "price": -0.055,
+    "is_free": -0.013,
+    "early_access": -0.049,
+    "release_year": -0.114,
+    "history_size": -0.026,
+    "history_missing": -0.021,
+    "history_median_playtime": -0.015,
+    "history_share_free": 0.033,
+    "history_median_price": -0.008,
+    "genre_overlap": -0.005
+  },
+  "price_table": [
+    {
+      "price_band": "Free",
+      "n": 14677,
+      "recommend_rate": 0.8873748041152825,
+      "median_price": 0.0
+    },
+    {
+      "price_band": "0-5",
+      "n": 4264,
+      "recommend_rate": 0.8306754221388368,
+      "median_price": 4.99
+    },
+    {
+      "price_band": "5-10",
+      "n": 8627,
+      "recommend_rate": 0.9283644372319462,
+      "median_price": 9.99
+    },
+    {
+      "price_band": "10-20",
+      "n": 17270,
+      "recommend_rate": 0.9181818181818182,
+      "median_price": 17.99
+    },
+    {
+      "price_band": "20-40",
+      "n": 6093,
+      "recommend_rate": 0.8857705563761694,
+      "median_price": 29.99
+    },
+    {
+      "price_band": "40+",
+      "n": 1568,
+      "recommend_rate": 0.6970663265306123,
+      "median_price": 59.99
+    }
+  ],
+  "year_table": [
+    {
+      "year_band": "Before 2010",
+      "n": 10021,
+      "recommend_rate": 0.9495060373216246
+    },
+    {
+      "year_band": "2010-2012",
+      "n": 14183,
+      "recommend_rate": 0.9189875202707467
+    },
+    {
+      "year_band": "2013-2014",
+      "n": 16843,
+      "recommend_rate": 0.8736567119871756
+    },
+    {
+      "year_band": "2015-2016",
+      "n": 9382,
+      "recommend_rate": 0.8403325516947346
+    },
+    {
+      "year_band": "2017",
+      "n": 2070,
+      "recommend_rate": 0.8570048309178744
+    }
+  ],
+  "history_table": [
+    {
+      "history_band": "0",
+      "n": 5544,
+      "recommend_rate": 0.875
+    },
+    {
+      "history_band": "1-10",
+      "n": 1017,
+      "recommend_rate": 0.943952802359882
+    },
+    {
+      "history_band": "11-50",
+      "n": 10767,
+      "recommend_rate": 0.9143679762236463
+    },
+    {
+      "history_band": "51-100",
+      "n": 14106,
+      "recommend_rate": 0.897844888699844
+    },
+    {
+      "history_band": "100+",
+      "n": 21065,
+      "recommend_rate": 0.8830287206266318
+    }
+  ],
+  "top_games": [
+    {
+      "item_id": "730",
+      "app_name": "Counter-Strike: Global Offensive",
+      "n": 3708,
+      "recommend_rate": 0.9247572815533981
+    },
+    {
+      "item_id": "440",
+      "app_name": "Team Fortress 2",
+      "n": 3694,
+      "recommend_rate": 0.9667027612344342
+    },
+    {
+      "item_id": "4000",
+      "app_name": "Garry's Mod",
+      "n": 1704,
+      "recommend_rate": 0.9724178403755869
+    },
+    {
+      "item_id": "570",
+      "app_name": "Dota 2",
+      "n": 1544,
+      "recommend_rate": 0.9332901554404145
+    },
+    {
+      "item_id": "218620",
+      "app_name": "PAYDAY 2",
+      "n": 1113,
+      "recommend_rate": 0.8014375561545373
+    },
+    {
+      "item_id": "304930",
+      "app_name": "Unturned",
+      "n": 1031,
+      "recommend_rate": 0.9146459747817652
+    },
+    {
+      "item_id": "252490",
+      "app_name": "Rust",
+      "n": 806,
+      "recommend_rate": 0.8622828784119106
+    },
+    {
+      "item_id": "550",
+      "app_name": "Left 4 Dead 2",
+      "n": 743,
+      "recommend_rate": 0.971736204576043
+    }
+  ],
+  "corr_matrix": {
+    "interested": {
+      "interested": 1.0,
+      "price": -0.055,
+      "is_free": -0.013,
+      "early_access": -0.049,
+      "release_year": -0.114,
+      "history_size": -0.026,
+      "history_missing": -0.021,
+      "history_median_playtime": -0.015,
+      "history_share_free": 0.033,
+      "history_median_price": -0.008,
+      "genre_overlap": -0.005
+    },
+    "price": {
+      "interested": -0.055,
+      "price": 1.0,
+      "is_free": -0.558,
+      "early_access": 0.127,
+      "release_year": 0.167,
+      "history_size": 0.029,
+      "history_missing": 0.027,
+      "history_median_playtime": 0.01,
+      "history_share_free": -0.167,
+      "history_median_price": 0.153,
+      "genre_overlap": -0.086
+    },
+    "is_free": {
+      "interested": -0.013,
+      "price": -0.558,
+      "is_free": 1.0,
+      "early_access": -0.098,
+      "release_year": -0.004,
+      "history_size": -0.089,
+      "history_missing": -0.017,
+      "history_median_playtime": 0.008,
+      "history_share_free": 0.253,
+      "history_median_price": -0.188,
+      "genre_overlap": 0.119
+    },
+    "early_access": {
+      "interested": -0.049,
+      "price": 0.127,
+      "is_free": -0.098,
+      "early_access": 1.0,
+      "release_year": 0.119,
+      "history_size": -0.009,
+      "history_missing": 0.0,
+      "history_median_playtime": 0.02,
+      "history_share_free": -0.011,
+      "history_median_price": 0.032,
+      "genre_overlap": 0.141
+    },
+    "release_year": {
+      "interested": -0.114,
+      "price": 0.167,
+      "is_free": -0.004,
+      "early_access": 0.119,
+      "release_year": 1.0,
+      "history_size": 0.031,
+      "history_missing": 0.012,
+      "history_median_playtime": 0.008,
+      "history_share_free": -0.038,
+      "history_median_price": 0.041,
+      "genre_overlap": 0.166
+    },
+    "history_size": {
+      "interested": -0.026,
+      "price": 0.029,
+      "is_free": -0.089,
+      "early_access": -0.009,
+      "release_year": 0.031,
+      "history_size": 1.0,
+      "history_missing": -0.194,
+      "history_median_playtime": -0.063,
+      "history_share_free": -0.159,
+      "history_median_price": 0.155,
+      "genre_overlap": 0.098
+    },
+    "history_missing": {
+      "interested": -0.021,
+      "price": 0.027,
+      "is_free": -0.017,
+      "early_access": 0.0,
+      "release_year": 0.012,
+      "history_size": -0.194,
+      "history_missing": 1.0,
+      "history_median_playtime": -0.121,
+      "history_share_free": -0.385,
+      "history_median_price": -0.479,
+      "genre_overlap": -0.482
+    },
+    "history_median_playtime": {
+      "interested": -0.015,
+      "price": 0.01,
+      "is_free": 0.008,
+      "early_access": 0.02,
+      "release_year": 0.008,
+      "history_size": -0.063,
+      "history_missing": -0.121,
+      "history_median_playtime": 1.0,
+      "history_share_free": 0.023,
+      "history_median_price": 0.16,
+      "genre_overlap": 0.047
+    },
+    "history_share_free": {
+      "interested": 0.033,
+      "price": -0.167,
+      "is_free": 0.253,
+      "early_access": -0.011,
+      "release_year": -0.038,
+      "history_size": -0.159,
+      "history_missing": -0.385,
+      "history_median_playtime": 0.023,
+      "history_share_free": 1.0,
+      "history_median_price": -0.459,
+      "genre_overlap": 0.255
+    },
+    "history_median_price": {
+      "interested": -0.008,
+      "price": 0.153,
+      "is_free": -0.188,
+      "early_access": 0.032,
+      "release_year": 0.041,
+      "history_size": 0.155,
+      "history_missing": -0.479,
+      "history_median_playtime": 0.16,
+      "history_share_free": -0.459,
+      "history_median_price": 1.0,
+      "genre_overlap": 0.163
+    },
+    "genre_overlap": {
+      "interested": -0.005,
+      "price": -0.086,
+      "is_free": 0.119,
+      "early_access": 0.141,
+      "release_year": 0.166,
+      "history_size": 0.098,
+      "history_missing": -0.482,
+      "history_median_playtime": 0.047,
+      "history_share_free": 0.255,
+      "history_median_price": 0.163,
+      "genre_overlap": 1.0
+    }
+  }
+}

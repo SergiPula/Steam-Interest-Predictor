@@ -1,0 +1,310 @@
+[
+  {
+    "example": "true_positive",
+    "user_id": "abcd123d",
+    "item_id": "42700",
+    "app_name": "Call of Duty\u00ae: Black Ops",
+    "favorite_genres": "Action|Indie|Simulation",
+    "price": 39.99,
+    "is_free": 0,
+    "actual": 1,
+    "predicted": 1,
+    "probability_interested": 0.9352,
+    "threshold": 0.9,
+    "top_positive_contributions": [
+      {
+        "feature": "user_fav_genre_adventure",
+        "label": "favorite genre: adventure",
+        "value": 0.0,
+        "contribution": 0.3137
+      },
+      {
+        "feature": "release_year",
+        "label": "game release year",
+        "value": 2010.0,
+        "contribution": 0.2792
+      },
+      {
+        "feature": "user_fav_genre_free_to_play",
+        "label": "favorite genre: free to play",
+        "value": 0.0,
+        "contribution": 0.2579
+      },
+      {
+        "feature": "game_tag_online_co_op",
+        "label": "game tag: online co op",
+        "value": 1.0,
+        "contribution": 0.2008
+      },
+      {
+        "feature": "history_missing",
+        "label": "no remaining library history",
+        "value": 0.0,
+        "contribution": 0.1988
+      }
+    ],
+    "top_negative_contributions": [
+      {
+        "feature": "user_fav_genre_simulation",
+        "label": "favorite genre: simulation",
+        "value": 1.0,
+        "contribution": -0.6174
+      },
+      {
+        "feature": "is_free",
+        "label": "game is free-to-play",
+        "value": 0.0,
+        "contribution": -0.1949
+      },
+      {
+        "feature": "game_genre_indie",
+        "label": "game genre: indie",
+        "value": 0.0,
+        "contribution": -0.194
+      },
+      {
+        "feature": "game_tag_atmospheric",
+        "label": "game tag: atmospheric",
+        "value": 0.0,
+        "contribution": -0.1307
+      },
+      {
+        "feature": "user_fav_genre_indie",
+        "label": "favorite genre: indie",
+        "value": 1.0,
+        "contribution": -0.1286
+      }
+    ]
+  },
+  {
+    "example": "true_negative",
+    "user_id": "BigAndySon",
+    "item_id": "285580",
+    "app_name": "ACE - Arena: Cyber Evolution",
+    "favorite_genres": "Action|Indie|Free to Play",
+    "price": 189.96,
+    "is_free": 0,
+    "actual": 0,
+    "predicted": 0,
+    "probability_interested": 0.5257,
+    "threshold": 0.9,
+    "top_positive_contributions": [
+      {
+        "feature": "user_fav_genre_adventure",
+        "label": "favorite genre: adventure",
+        "value": 0.0,
+        "contribution": 0.3137
+      },
+      {
+        "feature": "game_genre_indie",
+        "label": "game genre: indie",
+        "value": 1.0,
+        "contribution": 0.2802
+      },
+      {
+        "feature": "history_missing",
+        "label": "no remaining library history",
+        "value": 0.0,
+        "contribution": 0.1988
+      },
+      {
+        "feature": "game_tag_simulation",
+        "label": "game tag: simulation",
+        "value": 0.0,
+        "contribution": 0.161
+      },
+      {
+        "feature": "early_access",
+        "label": "game is Early Access",
+        "value": 1.0,
+        "contribution": 0.1449
+      }
+    ],
+    "top_negative_contributions": [
+      {
+        "feature": "game_genre_free_to_play",
+        "label": "game genre: free to play",
+        "value": 1.0,
+        "contribution": -0.6444
+      },
+      {
+        "feature": "game_genre_sports",
+        "label": "game genre: sports",
+        "value": 1.0,
+        "contribution": -0.6315
+      },
+      {
+        "feature": "user_fav_genre_free_to_play",
+        "label": "favorite genre: free to play",
+        "value": 1.0,
+        "contribution": -0.6032
+      },
+      {
+        "feature": "release_year",
+        "label": "game release year",
+        "value": 2014.0,
+        "contribution": -0.2642
+      },
+      {
+        "feature": "price",
+        "label": "game price",
+        "value": 189.96,
+        "contribution": -0.2222
+      }
+    ]
+  },
+  {
+    "example": "false_negative",
+    "user_id": "orangejuiceanddoobies",
+    "item_id": "209650",
+    "app_name": "Call of Duty\u00ae: Advanced Warfare - Gold Edition",
+    "favorite_genres": "Action|Indie|Adventure",
+    "price": 59.99,
+    "is_free": 0,
+    "actual": 1,
+    "predicted": 0,
+    "probability_interested": 0.8583,
+    "threshold": 0.9,
+    "top_positive_contributions": [
+      {
+        "feature": "user_fav_genre_free_to_play",
+        "label": "favorite genre: free to play",
+        "value": 0.0,
+        "contribution": 0.2579
+      },
+      {
+        "feature": "game_tag_online_co_op",
+        "label": "game tag: online co op",
+        "value": 1.0,
+        "contribution": 0.2008
+      },
+      {
+        "feature": "history_missing",
+        "label": "no remaining library history",
+        "value": 0.0,
+        "contribution": 0.1988
+      },
+      {
+        "feature": "game_genre_free_to_play",
+        "label": "game genre: free to play",
+        "value": 0.0,
+        "contribution": 0.1939
+      },
+      {
+        "feature": "game_tag_simulation",
+        "label": "game tag: simulation",
+        "value": 0.0,
+        "contribution": 0.161
+      }
+    ],
+    "top_negative_contributions": [
+      {
+        "feature": "user_fav_genre_adventure",
+        "label": "favorite genre: adventure",
+        "value": 1.0,
+        "contribution": -0.4607
+      },
+      {
+        "feature": "release_year",
+        "label": "game release year",
+        "value": 2014.0,
+        "contribution": -0.2642
+      },
+      {
+        "feature": "history_share_free",
+        "label": "share of free games in history",
+        "value": 0.0583333333333333,
+        "contribution": -0.1956
+      },
+      {
+        "feature": "is_free",
+        "label": "game is free-to-play",
+        "value": 0.0,
+        "contribution": -0.1949
+      },
+      {
+        "feature": "game_genre_indie",
+        "label": "game genre: indie",
+        "value": 0.0,
+        "contribution": -0.194
+      }
+    ]
+  },
+  {
+    "example": "false_positive",
+    "user_id": "76561198074644990",
+    "item_id": "9180",
+    "app_name": "Commander Keen",
+    "favorite_genres": "Action|Indie|Adventure",
+    "price": 4.99,
+    "is_free": 0,
+    "actual": 0,
+    "predicted": 1,
+    "probability_interested": 0.9946,
+    "threshold": 0.9,
+    "top_positive_contributions": [
+      {
+        "feature": "release_year",
+        "label": "game release year",
+        "value": 1990.0,
+        "contribution": 2.9962
+      },
+      {
+        "feature": "user_fav_genre_free_to_play",
+        "label": "favorite genre: free to play",
+        "value": 0.0,
+        "contribution": 0.2579
+      },
+      {
+        "feature": "history_missing",
+        "label": "no remaining library history",
+        "value": 0.0,
+        "contribution": 0.1988
+      },
+      {
+        "feature": "game_genre_free_to_play",
+        "label": "game genre: free to play",
+        "value": 0.0,
+        "contribution": 0.1939
+      },
+      {
+        "feature": "game_tag_simulation",
+        "label": "game tag: simulation",
+        "value": 0.0,
+        "contribution": 0.161
+      }
+    ],
+    "top_negative_contributions": [
+      {
+        "feature": "user_fav_genre_adventure",
+        "label": "favorite genre: adventure",
+        "value": 1.0,
+        "contribution": -0.4607
+      },
+      {
+        "feature": "is_free",
+        "label": "game is free-to-play",
+        "value": 0.0,
+        "contribution": -0.1949
+      },
+      {
+        "feature": "game_genre_indie",
+        "label": "game genre: indie",
+        "value": 0.0,
+        "contribution": -0.194
+      },
+      {
+        "feature": "game_tag_online_co_op",
+        "label": "game tag: online co op",
+        "value": 0.0,
+        "contribution": -0.1727
+      },
+      {
+        "feature": "game_tag_co_op",
+        "label": "game tag: co op",
+        "value": 0.0,
+        "contribution": -0.1669
+      }
+    ]
+  }
+]
